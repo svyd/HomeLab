@@ -1,6 +1,21 @@
 ```bash
 date && df -h && vcgencmd measure_temp && uname -a
 
+Tue 24 Nov 21:00:57 EET 2026
+Filesystem      Size  Used Avail Use% Mounted on
+udev            318M     0  318M   0% /dev
+tmpfs           182M  4.2M  177M   3% /run
+/dev/mmcblk0p2   58G  5.4G   51G  10% /
+tmpfs           453M     0  453M   0% /dev/shm
+tmpfs           5.0M   12K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/mmcblk0p1  505M   67M  438M  14% /boot/firmware
+tmpfs           453M     0  453M   0% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs            91M  8.0K   91M   1% /run/user/1000
+temp=47.2'C
+Linux prometheus 6.18.50+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux
+
 Mon 19 Oct 01:50:26 EEST 2026
 Filesystem      Size  Used Avail Use% Mounted on
 udev            317M     0  317M   0% /dev

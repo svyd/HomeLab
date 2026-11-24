@@ -3,6 +3,28 @@
 hostname -f && date && df -h && vcgencmd measure_temp && sudo smartctl -a /dev/nvme0n1 | grep Temperature && uname -a
 
 patna
+Tue 24 Nov 20:57:54 EET 2026
+Filesystem      Size  Used Avail Use% Mounted on
+udev            7.9G     0  7.9G   0% /dev
+tmpfs           3.2G   52M  3.2G   2% /run
+/dev/nvme0n1p2  917G   17G  864G   2% /
+tmpfs           8.0G     0  8.0G   0% /dev/shm
+tmpfs           5.0M   48K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           8.0G     0  8.0G   0% /tmp
+/dev/nvme0n1p1  510M   68M  443M  14% /boot/firmware
+tmpfs           1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA10.service
+tmpfs           1.6G   32K  1.6G   1% /run/user/1000
+temp=48.3'C
+Temperature:                        28 Celsius
+Warning  Comp. Temperature Time:    0
+Critical Comp. Temperature Time:    0
+Temperature Sensor 1:               28 Celsius
+Temperature Sensor 2:               28 Celsius
+Linux patna 6.18.50+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux
+
+patna
 Mon 19 Oct 01:51:06 EEST 2026
 Filesystem      Size  Used Avail Use% Mounted on
 udev            7.9G     0  7.9G   0% /dev
