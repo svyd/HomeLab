@@ -1,6 +1,29 @@
 ```bash
 
-hostname -f && date && df -h && vcgencmd measure_temp && sudo smartctl -a /dev/nvme0n1 | grep Temperature && uname -a
+hostname -f && date && df -h && vcgencmd measure_temp && sudo smartctl -a /dev/nvme0n1 | grep Temperature && uptime && uname -a
+
+patna
+Sun 20 Dec 17:22:19 EET 2026
+Filesystem      Size  Used Avail Use% Mounted on
+udev            7.9G     0  7.9G   0% /dev
+tmpfs           3.2G  136M  3.1G   5% /run
+/dev/nvme0n1p2  917G   12G  868G   2% /
+tmpfs           8.0G     0  8.0G   0% /dev/shm
+tmpfs           5.0M   48K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           8.0G     0  8.0G   0% /tmp
+/dev/nvme0n1p1  510M   68M  443M  14% /boot/firmware
+tmpfs           1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA10.service
+tmpfs           1.6G   32K  1.6G   1% /run/user/1000
+temp=49.9'C
+Temperature:                        30 Celsius
+Warning  Comp. Temperature Time:    0
+Critical Comp. Temperature Time:    0
+Temperature Sensor 1:               30 Celsius
+Temperature Sensor 2:               29 Celsius
+ 17:22:19 up 17 days, 19:48,  1 user,  load average: 0.11, 0.10, 0.09
+Linux patna 6.18.50+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux
 
 patna
 Tue 24 Nov 20:57:54 EET 2026
